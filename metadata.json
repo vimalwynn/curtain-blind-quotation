@@ -1,0 +1,5 @@
+{
+  "name": "Curtain & Blind Quotation Tool",
+  "description": "A tool to generate price estimates for custom curtains and blinds. Enter your dimensions and choose your options to get an instant quote.",
+  "requestFramePermissions": []
+}
